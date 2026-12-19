@@ -1,0 +1,9 @@
+alpha 0 positive at 0.11294 negative at 0.11314
+alpha 1/2 positive at 0.20501 negative at 0.20521
+alpha 9/10 positive at 0.32491 negative at 0.32511
+alpha 1 positive at 0.36593 negative at 0.36613
+rejected interior
+rejected width
+rejected signs
+rejected signs
+rejected rational inputs
